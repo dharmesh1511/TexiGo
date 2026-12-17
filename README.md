@@ -83,12 +83,12 @@ Password:- admin
 
 ## Screenshots
 
-![Home Page](texibooking/docs/images/Home-page.png)
+![Home Page](TexiGo-main/docs/images/Home-page.png)
 
-![Login Page](texibooking/docs/images/Login-page.png)
+![Login Page](TexiGo-main/docs/images/Login-page.png)
 
-![Ride History](texibooking/docs/images/History-page.png)
+![Ride History](TexiGo-main/docs/images/History-page.png)
 
-![Admin Dashboard](texibooking/docs/images/Admin-dashboard.png)
+![Admin Dashboard](TexiGo-main/docs/images/Admin-dashboard.png)
 
-![Driver Dashboard](texibooking/docs/images/Driver-dashboard.png)
+![Driver Dashboard](TexiGo-main/docs/images/Driver-dashboard.png)
